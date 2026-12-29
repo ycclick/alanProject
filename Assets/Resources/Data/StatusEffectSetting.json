@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "Strength",
+      "category": "Buff",
+      "effect": "AttackDamage",
+      "amountPerStack": 2,
+      "maxStacks": 3,
+      "durationTurns": 2,
+      "description": "每層增加 2 點攻擊傷害。重複施加時疊層並刷新持續時間。"
+    },
+    {
+      "id": "Weak",
+      "category": "Debuff",
+      "effect": "AttackDamage",
+      "amountPerStack": -2,
+      "maxStacks": 3,
+      "durationTurns": 2,
+      "description": "每層減少 2 點攻擊傷害，最低降到 0。"
+    },
+    {
+      "id": "Poison",
+      "category": "Debuff",
+      "effect": "TurnEndDamage",
+      "amountPerStack": 1,
+      "maxStacks": 5,
+      "durationTurns": 2,
+      "description": "持有者回合結束時，每層扣 1 點生命，穿透護甲。"
+    },
+    {
+      "id": "Stun",
+      "category": "Debuff",
+      "effect": "SkipEnemyAction",
+      "amountPerStack": 0,
+      "maxStacks": 1,
+      "durationTurns": 1,
+      "description": "敵人顯示暈眩，跳過本次行動，之後繼續攻擊譜。"
+    }
+  ]
+}

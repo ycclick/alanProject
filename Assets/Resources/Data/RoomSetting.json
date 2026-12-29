@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "一般怪物",
+      "icon": "Map/Icons/N0001",
+      "IsContinuous": true
+    },
+    {
+      "id": "2",
+      "name": "精英怪物",
+      "icon": "Map/Icons/N0002",
+      "IsContinuous": true
+    },
+    {
+      "id": "3",
+      "name": "鐵匠",
+      "icon": "Map/Icons/N0003",
+      "IsContinuous": false
+    },
+    {
+      "id": "4",
+      "name": "商人",
+      "icon": "Map/Icons/N0004",
+      "IsContinuous": false
+    },
+    {
+      "id": "5",
+      "name": "冥想室",
+      "icon": "Map/Icons/N0005",
+      "IsContinuous": false
+    },
+    {
+      "id": "6",
+      "name": "寶箱",
+      "icon": "Map/Icons/N0006",
+      "IsContinuous": false
+    },
+    {
+      "id": "7",
+      "name": "未知",
+      "icon": "Map/Icons/N0007",
+      "IsContinuous": true
+    },
+    {
+      "id": "8",
+      "name": "命運",
+      "icon": "Map/Icons/N0008",
+      "IsContinuous": false
+    },
+    {
+      "id": "9",
+      "name": "聖水池",
+      "icon": "Map/Icons/N0009",
+      "IsContinuous": false
+    }
+  ]
+}

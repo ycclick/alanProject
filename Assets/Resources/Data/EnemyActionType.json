@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": "Attack",
+      "description": "出牌停在紅格或經過紅格時觸發。敵人回合依玩家所在格判定。"
+    },
+    {
+      "id": "Guard",
+      "description": "敵人回合依 generateArmor 決定是否生成護甲，下次敵人回合開始清除。"
+    },
+    {
+      "id": "Buff",
+      "description": "敵人回合給自己加指定狀態，層數填在攻擊譜。"
+    },
+    {
+      "id": "Debuff",
+      "description": "觸發範圍同攻擊，對玩家施加指定狀態。"
+    }
+  ]
+}

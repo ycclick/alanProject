@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "E001",
+      "maxHp": 24,
+      "hitsToAdvance": 2,
+      "actionIds": [
+        "A001",
+        "A002",
+        "A003"
+      ]
+    },
+    {
+      "id": "E002",
+      "maxHp": 38,
+      "hitsToAdvance": 3,
+      "actionIds": [
+        "A004",
+        "A006",
+        "A005",
+        "A007"
+      ]
+    }
+  ]
+}

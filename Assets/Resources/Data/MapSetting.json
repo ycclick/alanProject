@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "mapId": 1,
+      "name": "地下長廊",
+      "roomCount": 4,
+      "pickCount": 1,
+      "mapStructure": [
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "mapId": 2,
+      "name": "空心湖畔",
+      "roomCount": 4,
+      "pickCount": 1,
+      "mapStructure": [
+        5,
+        5,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "items": [
+    {
+      "id": "A001",
+      "actionType": "Attack",
+      "cells": [
+        4,
+        5,
+        6
+      ],
+      "damageMin": 4,
+      "damageMax": 6,
+      "strongAttack": false,
+      "hidden": false,
+      "generateArmor": false,
+      "armor": 0,
+      "stacks": 0
+    },
+    {
+      "id": "A002",
+      "actionType": "Attack",
+      "cells": [
+        1,
+        5,
+        9
+      ],
+      "damageMin": 2,
+      "damageMax": 4,
+      "strongAttack": false,
+      "hidden": false,
+      "generateArmor": false,
+      "armor": 0,
+      "statusId": "Poison",
+      "stacks": 2
+    },
+    {
+      "id": "A003",
+      "actionType": "Guard",
+      "damageMin": 0,
+      "damageMax": 0,
+      "strongAttack": false,
+      "hidden": false,
+      "generateArmor": true,
+      "armor": 5,
+      "stacks": 0
+    },
+    {
+      "id": "A004",
+      "actionType": "Buff",
+      "damageMin": 0,
+      "damageMax": 0,
+      "strongAttack": false,
+      "hidden": false,
+      "generateArmor": false,
+      "armor": 0,
+      "statusId": "Strength",
+      "stacks": 1
+    },
+    {
+      "id": "A005",
+      "actionType": "Debuff",
+      "cells": [
+        2,
+        5,
+        8
+      ],
+      "damageMin": 0,
+      "damageMax": 0,
+      "strongAttack": false,
+      "hidden": true,
+      "generateArmor": false,
+      "armor": 0,
+      "statusId": "Weak",
+      "stacks": 1
+    },
+    {
+      "id": "A006",
+      "actionType": "Attack",
+      "cells": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "damageMin": 7,
+      "damageMax": 10,
+      "strongAttack": true,
+      "hidden": false,
+      "generateArmor": false,
+      "armor": 0,
+      "stacks": 0
+    },
+    {
+      "id": "A007",
+      "actionType": "Guard",
+      "damageMin": 0,
+      "damageMax": 0,
+      "strongAttack": false,
+      "hidden": false,
+      "generateArmor": false,
+      "armor": 5,
+      "stacks": 0
+    }
+  ]
+}

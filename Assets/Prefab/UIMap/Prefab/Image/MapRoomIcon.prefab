@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5384401199535106781
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1630506310648000713}
+  - component: {fileID: 1013642584179857691}
+  m_Layer: 5
+  m_Name: MapRoomIcon
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1630506310648000713
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5384401199535106781}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1013642584179857691
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5384401199535106781}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b9b01ca7b7f5cbd48bd6fb273625a274, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Game.Core.ReferenceCollector
+  entries:
+  - key: RC_MapStage
+    value: {fileID: 0}
+  - key: MapIcon1
+    value: {fileID: 21300000, guid: d7b181210bce4a77ba8bf1da522c13df, type: 3}
+  - key: MapIcon2
+    value: {fileID: 21300000, guid: 0ffcf4e811d74f299f3d880680975179, type: 3}
+  - key: MapIcon3
+    value: {fileID: 21300000, guid: 2f975f9cee704394bc68313cfe18dee3, type: 3}
+  - key: MapIcon4
+    value: {fileID: 21300000, guid: cb26da3f2ec0471587c7f500619d6351, type: 3}
+  - key: MapIcon5
+    value: {fileID: 21300000, guid: dd9fe567e4204e7fb0ad4659a9187f15, type: 3}
+  - key: MapIcon6
+    value: {fileID: 21300000, guid: 0790ff7ac50d4498a97e6e743fef5ad3, type: 3}
+  - key: MapIcon7
+    value: {fileID: 21300000, guid: dc7fdff002ab4edca7ce16949e8f9ef3, type: 3}
+  - key: MapIcon8
+    value: {fileID: 21300000, guid: 7dd988a14e04478ca248dc8ed6a1c4eb, type: 3}
+  - key: MapIcon9
+    value: {fileID: 21300000, guid: bd63f4ef79314d2e8ed73846e82ad916, type: 3}

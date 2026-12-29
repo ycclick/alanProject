@@ -14,7 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
   m_GroupName: UIObject
   m_GUID: 397ebf3c67ffe824faaef84b640f2102
-  m_SerializeEntries: []
+  m_SerializeEntries:
+  - m_GUID: 66f17cd8686305c49a5bea2e922e9e66
+    m_Address: UIMap
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 543afff384d3cda4fbefc2c793f76c75, type: 2}
   m_SchemaSet:

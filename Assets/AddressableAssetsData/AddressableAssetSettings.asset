@@ -54,7 +54,7 @@ MonoBehaviour:
     m_Id: 
   m_RemoteCatalogLoadPath:
     m_Id: 
-  m_ContentStateBuildPathProfileVariableName: 
+  m_ContentStateBuildPathProfileVariableName: <default settings path>
   m_CustomContentStateBuildPath: 
   m_ContentStateBuildPath: 
   m_BuildAddressablesWithPlayerBuild: 0
@@ -62,6 +62,7 @@ MonoBehaviour:
   m_GroupAssets:
   - {fileID: 11400000, guid: 455e3aa7bdf56b74a8cd7db24cc41678, type: 2}
   - {fileID: 11400000, guid: 2a56eecd7ba5b9041b4e2130b479f319, type: 2}
+  - {fileID: 11400000, guid: c900effe02c02804db725a579360dc00, type: 2}
   - {fileID: 11400000, guid: 89911151873c9c549a39d50d87091481, type: 2}
   - {fileID: 11400000, guid: 4599c37fba5793c47b7b09819f4f68f9, type: 2}
   m_BuildSettings:

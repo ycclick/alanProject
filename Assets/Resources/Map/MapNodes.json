@@ -1,0 +1,374 @@
+{
+  "nodes": [
+    {
+      "id": "N0001",
+      "name": "一般怪物",
+      "icon": "Map/Icons/N0001"
+    },
+    {
+      "id": "N0002",
+      "name": "精英怪物",
+      "icon": "Map/Icons/N0002"
+    },
+    {
+      "id": "N0003",
+      "name": "鐵匠",
+      "icon": "Map/Icons/N0003"
+    },
+    {
+      "id": "N0004",
+      "name": "商人",
+      "icon": "Map/Icons/N0004"
+    },
+    {
+      "id": "N0005",
+      "name": "冥想室",
+      "icon": "Map/Icons/N0005"
+    },
+    {
+      "id": "N0006",
+      "name": "寶箱",
+      "icon": "Map/Icons/N0006"
+    },
+    {
+      "id": "N0007",
+      "name": "未知",
+      "icon": "Map/Icons/N0007"
+    },
+    {
+      "id": "N0008",
+      "name": "命運",
+      "icon": "Map/Icons/N0008"
+    },
+    {
+      "id": "N0009",
+      "name": "聖水池",
+      "icon": "Map/Icons/N0009"
+    }
+  ],
+  "maps": [
+    {
+      "mapId": 1,
+      "name": "地下城",
+      "roomCount": 4,
+      "pickCount": 1,
+      "mapStructure": [
+        5,
+        5,
+        5
+      ]
+    }
+  ],
+  "levelStructures": [
+    {
+      "Id": "1",
+      "mapID": 1,
+      "roomStructure": 4,
+      "pickCount": 1,
+      "roomProportion": [
+        {
+          "roomId": 1,
+          "weight": 0.3
+        },
+        {
+          "roomId": 2,
+          "weight": 0.15
+        },
+        {
+          "roomId": 5,
+          "weight": 0.1
+        },
+        {
+          "roomId": 7,
+          "weight": 0.25
+        },
+        {
+          "roomId": 8,
+          "weight": 0.3
+        }
+      ],
+      "roomEndFixed": false,
+      "roomEndID": []
+    },
+    {
+      "Id": "2",
+      "mapID": 1,
+      "roomStructure": 4,
+      "pickCount": 1,
+      "roomProportion": [
+        {
+          "roomId": 1,
+          "weight": 0.2
+        },
+        {
+          "roomId": 2,
+          "weight": 0.3
+        },
+        {
+          "roomId": 3,
+          "weight": 0.2
+        },
+        {
+          "roomId": 4,
+          "weight": 0.2
+        },
+        {
+          "roomId": 5,
+          "weight": 0.2
+        },
+        {
+          "roomId": 6,
+          "weight": 0.05
+        },
+        {
+          "roomId": 7,
+          "weight": 0.1
+        },
+        {
+          "roomId": 8,
+          "weight": 0.1
+        },
+        {
+          "roomId": 9,
+          "weight": 0.15
+        }
+      ],
+      "roomEndFixed": true,
+      "roomEndID": [
+        6
+      ]
+    },
+    {
+      "Id": "3",
+      "mapID": 1,
+      "roomStructure": 4,
+      "pickCount": 1,
+      "roomProportion": [
+        {
+          "roomId": 1,
+          "weight": 0.05
+        },
+        {
+          "roomId": 2,
+          "weight": 0.3
+        },
+        {
+          "roomId": 3,
+          "weight": 0.3
+        },
+        {
+          "roomId": 4,
+          "weight": 0.1
+        },
+        {
+          "roomId": 5,
+          "weight": 0.2
+        },
+        {
+          "roomId": 6,
+          "weight": 0.05
+        },
+        {
+          "roomId": 7,
+          "weight": 0.3
+        },
+        {
+          "roomId": 8,
+          "weight": 0.3
+        },
+        {
+          "roomId": 9,
+          "weight": 0.2
+        }
+      ],
+      "roomEndFixed": true,
+      "roomEndID": [
+        9,
+        5
+      ]
+    },
+    {
+      "Id": "4",
+      "mapID": 2,
+      "roomStructure": 4,
+      "pickCount": 1,
+      "roomProportion": [
+        {
+          "roomId": 1,
+          "weight": 0.3
+        },
+        {
+          "roomId": 2,
+          "weight": 0.15
+        },
+        {
+          "roomId": 5,
+          "weight": 0.1
+        },
+        {
+          "roomId": 7,
+          "weight": 0.25
+        },
+        {
+          "roomId": 8,
+          "weight": 0.4
+        }
+      ],
+      "roomEndFixed": false,
+      "roomEndID": []
+    },
+    {
+      "Id": "5",
+      "mapID": 2,
+      "roomStructure": 4,
+      "pickCount": 1,
+      "roomProportion": [
+        {
+          "roomId": 1,
+          "weight": 0.2
+        },
+        {
+          "roomId": 2,
+          "weight": 0.3
+        },
+        {
+          "roomId": 3,
+          "weight": 0.2
+        },
+        {
+          "roomId": 4,
+          "weight": 0.2
+        },
+        {
+          "roomId": 5,
+          "weight": 0.2
+        },
+        {
+          "roomId": 6,
+          "weight": 0.05
+        },
+        {
+          "roomId": 7,
+          "weight": 0.1
+        },
+        {
+          "roomId": 8,
+          "weight": 0.1
+        },
+        {
+          "roomId": 9,
+          "weight": 0.16
+        }
+      ],
+      "roomEndFixed": true,
+      "roomEndID": [
+        6
+      ]
+    },
+    {
+      "Id": "6",
+      "mapID": 2,
+      "roomStructure": 4,
+      "pickCount": 1,
+      "roomProportion": [
+        {
+          "roomId": 1,
+          "weight": 0.05
+        },
+        {
+          "roomId": 2,
+          "weight": 0.3
+        },
+        {
+          "roomId": 3,
+          "weight": 0.3
+        },
+        {
+          "roomId": 4,
+          "weight": 0.1
+        },
+        {
+          "roomId": 5,
+          "weight": 0.2
+        },
+        {
+          "roomId": 6,
+          "weight": 0.05
+        },
+        {
+          "roomId": 7,
+          "weight": 0.3
+        },
+        {
+          "roomId": 8,
+          "weight": 0.3
+        },
+        {
+          "roomId": 9,
+          "weight": 0.3
+        }
+      ],
+      "roomEndFixed": true,
+      "roomEndID": [
+        9,
+        5
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "1",
+      "name": "一般怪物",
+      "icon": "Map/Icons/N0001",
+      "IsContinuous": true
+    },
+    {
+      "id": "2",
+      "name": "精英怪物",
+      "icon": "Map/Icons/N0002",
+      "IsContinuous": true
+    },
+    {
+      "id": "3",
+      "name": "鐵匠",
+      "icon": "Map/Icons/N0003",
+      "IsContinuous": false
+    },
+    {
+      "id": "4",
+      "name": "商人",
+      "icon": "Map/Icons/N0004",
+      "IsContinuous": false
+    },
+    {
+      "id": "5",
+      "name": "冥想室",
+      "icon": "Map/Icons/N0005",
+      "IsContinuous": false
+    },
+    {
+      "id": "6",
+      "name": "寶箱",
+      "icon": "Map/Icons/N0006",
+      "IsContinuous": false
+    },
+    {
+      "id": "7",
+      "name": "未知",
+      "icon": "Map/Icons/N0007",
+      "IsContinuous": true
+    },
+    {
+      "id": "8",
+      "name": "命運",
+      "icon": "Map/Icons/N0008",
+      "IsContinuous": false
+    },
+    {
+      "id": "9",
+      "name": "聖水池",
+      "icon": "Map/Icons/N0009",
+      "IsContinuous": false
+    }
+  ]
+}
