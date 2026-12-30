@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace Game.Map
@@ -16,16 +17,26 @@ namespace Game.Map
             public string icon;
         }
 
-        public Entry[] nodes;
+        public List<Entry> nodes = new List<Entry>();
 
-        public static MapIconCatalog Load()
+        public void Load()
         {
-            return MapSettingConfig.LoadFromResource<MapIconCatalog>();
+            // 需要先建立 MapSettingConfig 實例，才能呼叫 GetRoomSetting()
+            var roomSettingList = MapSettingConfig.GetRoomSetting();
+            foreach (var roomsetting in roomSettingList) 
+            {
+                nodes.Add(new Entry()
+                {
+                    id = roomsetting.id,
+                    name = roomsetting.name,
+                    icon = roomsetting.icon,
+                });
+            }
         }
 
         public Sprite GetIcon(string nodeId)
         {
-            var entry = Array.Find(nodes, item => item.id == nodeId);
+            var entry = nodes.Find(item => item.id == nodeId);
             return entry == null ? null : Resources.Load<Sprite>(entry.icon);
         }
     }
